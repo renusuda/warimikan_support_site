@@ -1,0 +1,45 @@
+/* 全体のスタイル */
+body {
+  font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic',
+    'Meiryo', sans-serif;
+  line-height: 1.6;
+  color: #1f2214;
+  background-color: #f6f8ef;
+  margin: 0;
+  padding: 0;
+}
+
+/* ヘッダー */
+header {
+  background-color: #0c0e13;
+  padding: 1rem;
+}
+
+header h1 {
+  color: #c5f04a;
+  text-align: center;
+}
+
+/* コンテンツ */
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+main h2 {
+  border-bottom: 2px solid #9cc22a;
+  padding-bottom: 0.5rem;
+}
+
+a {
+  color: #4a6400;
+}
+
+/* フッター */
+footer {
+  background-color: #e8edd8;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 1rem;
+}

@@ -9,6 +9,12 @@ body {
   padding: 0;
 }
 
+/* 英語のページ */
+html:lang(en) body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial,
+    sans-serif;
+}
+
 /* ヘッダー */
 header {
   background-color: #0c0e13;
@@ -34,6 +40,12 @@ main h2 {
 
 a {
   color: #4a6400;
+}
+
+/* 言語の切り替え */
+.lang {
+  margin: 0;
+  text-align: right;
 }
 
 /* フッター */

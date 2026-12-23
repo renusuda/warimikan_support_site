@@ -4,83 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>プライバシーポリシー | わりみかん</title>
-    <style>
-      :root {
-        --text: #1f1f1f;
-        --muted: #5f5f5f;
-        --bg: #ffffff;
-        --border: #dddddd;
-        --head-bg: #f5f5f5;
-        --link: #0b57d0;
+    <link rel="stylesheet" href="privacy.css" />
+    <link rel="alternate" hreflang="en" href="en/privacy.html" />
+    <script>
+      // 日本語以外の端末では英語版を開く。英語版の「日本語」から来たとき（#ja）は開かない。
+      if (location.hash !== '#ja' && !/^ja\b/i.test(navigator.language)) {
+        location.replace('en/privacy.html');
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --text: #e8e8e8;
-          --muted: #a8a8a8;
-          --bg: #161616;
-          --border: #3a3a3a;
-          --head-bg: #222222;
-          --link: #8ab4f8;
-        }
-      }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--text);
-        font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans',
-          'Hiragino Kaku Gothic ProN', 'Noto Sans JP', Meiryo, sans-serif;
-        line-height: 1.8;
-      }
-      main {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 24px 16px 48px;
-      }
-      h1 {
-        font-size: 1.5em;
-        margin: 0 0 1em;
-      }
-      h2 {
-        font-size: 1.1em;
-        margin: 2em 0 0.5em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid var(--border);
-      }
-      a {
-        color: var(--link);
-        word-break: break-all;
-      }
-      ul {
-        padding-left: 1.4em;
-      }
-      .table-wrap {
-        overflow-x: auto;
-      }
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 0.95em;
-      }
-      th,
-      td {
-        border: 1px solid var(--border);
-        padding: 8px 10px;
-        text-align: left;
-        vertical-align: top;
-      }
-      th {
-        background: var(--head-bg);
-        white-space: nowrap;
-      }
-      .date {
-        margin-top: 3em;
-        color: var(--muted);
-        text-align: right;
-      }
-    </style>
+    </script>
   </head>
   <body>
     <main>
+      <p class="lang">
+        <a href="en/privacy.html" lang="en" hreflang="en">English</a>
+      </p>
       <h1>プライバシーポリシー</h1>
 
       <p>
